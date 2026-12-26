@@ -27,3 +27,6 @@ The robot starts from its charging dock, picks up medicine from the pharmacy, an
 - Pygame
 - A* Algorithm
 - Priority Queue
+
+
+![Simulation](screenshot.png)
