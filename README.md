@@ -1,4 +1,4 @@
-## FYP Robotics Project
+## Final Year Robotics Project
 
 **Group Members:**
 
