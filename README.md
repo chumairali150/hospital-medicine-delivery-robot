@@ -1,3 +1,12 @@
+## FYP Robotics Project
+
+**Group Members:**
+
+| No. | Name | Roll No. |
+| --- | --- | --- |
+| 1 | Muhammad Zaeem Babar | F23BARIN1E02120 |
+| 2 | Muhammad Umair Ali | F23BARIN1E02111 |
+
 # Hospital Medicine Delivery Robot
 
 A simulation of a medicine delivery robot for a hospital, built with Python and Pygame as a Robotics course project.
